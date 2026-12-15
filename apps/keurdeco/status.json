@@ -2,9 +2,9 @@
   "release": null,
   "ci": {
     "status": "completed",
-    "conclusion": "success",
-    "updatedAt": "2026-12-13T19:05:46Z",
-    "url": "https://github.com/teiki5320/Keurdeco/actions/runs/49150950514"
+    "conclusion": "failure",
+    "updatedAt": "2026-12-14T21:50:52Z",
+    "url": "https://github.com/teiki5320/Keurdeco/actions/runs/49401623553"
   },
-  "fetchedAt": "2026-12-13T20:54:57.663Z"
+  "fetchedAt": "2026-12-15T00:34:07.744Z"
 }
