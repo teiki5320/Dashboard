@@ -2,9 +2,9 @@
   "release": null,
   "ci": {
     "status": "completed",
-    "conclusion": "failure",
-    "updatedAt": "2026-12-25T11:33:06Z",
-    "url": "https://github.com/teiki5320/keurcook/actions/runs/51778439571"
+    "conclusion": "success",
+    "updatedAt": "2026-12-25T23:16:41Z",
+    "url": "https://github.com/teiki5320/keurcook/actions/runs/51862949217"
   },
-  "fetchedAt": "2026-12-25T13:04:17.484Z"
+  "fetchedAt": "2026-12-26T12:26:59.152Z"
 }
